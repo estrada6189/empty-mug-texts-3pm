@@ -56,6 +56,8 @@ payoff on the last word, "fresh."
 
 `main.py` (stdlib only) writes the text to `$MAKEFUN_OUTPUT_DIR/entry.txt`
 (default `/output/entry.txt`) after asserting it is 1–160 characters.
+Verified locally: `entry.txt` is exactly the 149-character line above,
+one line, inside the gate.
 
 Test:
 

@@ -1,8 +1,10 @@
 """What Your Empty Mug Texts You at 3 PM.
 
-Specificity-first selection (see README): the winner carries a receipt
-(empty since 11:47, a brown ring, backwash) and an escalation (the mug
-will tell everyone its drinker reheated it twice and called it fresh).
+Specificity-first selection (see README): ten candidates were compared
+pairwise on "most specific and feels most real?"; the winner carries a
+receipt (empty since 11:47, a brown ring, backwash) and an escalation
+(the mug will tell everyone its drinker reheated it twice and called it
+fresh), landing the payoff on the last word inside the 160-char gate.
 """
 
 import os
